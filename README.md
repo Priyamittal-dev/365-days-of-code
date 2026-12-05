@@ -1,6 +1,6 @@
 # 🚀 365 Days of Code — Software Engineering Showcase
 
-![Progress](https://img.shields.io/badge/Progress-101%20%2F%20365%20Days-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-102%20%2F%20365%20Days-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Daily%20Commit-Active-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -16,11 +16,12 @@ A daily software engineering challenge dedicated to building clean, practical mi
 ---
 
 ## 📊 Progress Dashboard
-- **Completed**: `101 / 365` projects (27.7%)
-- **Last Updated**: `2026-12-04 13:00 UTC`
+- **Completed**: `102 / 365` projects (27.9%)
+- **Last Updated**: `2026-12-05 06:08 UTC`
 
 | Day | Project Title | Tech Stack | Concepts / Tags | Code Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Day 102** | [Token Bucket Rate Limiter (PHP)](./projects/day-102-php-rate-limiter) | `PHP Modern (OOP & Micro-Service)` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-102-php-rate-limiter) |
 | **Day 101** | [Token Bucket Rate Limiter (MERN)](./projects/day-101-mern-rate-limiter) | `MERN / Node.js & React Full-Stack` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-101-mern-rate-limiter) |
 | **Day 100** | [Token Bucket Rate Limiter (TypeScript)](./projects/day-100-typescript_fullstack-rate-limiter) | `TypeScript Full-Stack & Developer Tooling` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-100-typescript_fullstack-rate-limiter) |
 | **Day 099** | [Token Bucket Rate Limiter (Go)](./projects/day-099-golang-rate-limiter) | `Go (Golang) Concurrent Systems & CLI` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-099-golang-rate-limiter) |
