@@ -1,6 +1,6 @@
 # 🚀 365 Days of Code — Software Engineering Showcase
 
-![Progress](https://img.shields.io/badge/Progress-122%20%2F%20365%20Days-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-123%20%2F%20365%20Days-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Daily%20Commit-Active-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -16,11 +16,12 @@ A daily software engineering challenge dedicated to building clean, practical mi
 ---
 
 ## 📊 Progress Dashboard
-- **Completed**: `122 / 365` projects (33.4%)
-- **Last Updated**: `2026-12-25 04:44 UTC`
+- **Completed**: `123 / 365` projects (33.7%)
+- **Last Updated**: `2026-12-26 04:41 UTC`
 
 | Day | Project Title | Tech Stack | Concepts / Tags | Code Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Day 123** | [Token Bucket Rate Limiter (Python)](./projects/day-123-python-rate-limiter) | `Python / FastAPI / Async Systems` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-123-python-rate-limiter) |
 | **Day 122** | [Token Bucket Rate Limiter (PHP)](./projects/day-122-php-rate-limiter) | `PHP Modern (OOP & Micro-Service)` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-122-php-rate-limiter) |
 | **Day 121** | [Token Bucket Rate Limiter (MERN)](./projects/day-121-mern-rate-limiter) | `MERN / Node.js & React Full-Stack` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-121-mern-rate-limiter) |
 | **Day 120** | [Token Bucket Rate Limiter (TypeScript)](./projects/day-120-typescript_fullstack-rate-limiter) | `TypeScript Full-Stack & Developer Tooling` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-120-typescript_fullstack-rate-limiter) |
