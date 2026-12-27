@@ -1,6 +1,6 @@
 # 🚀 365 Days of Code — Software Engineering Showcase
 
-![Progress](https://img.shields.io/badge/Progress-123%20%2F%20365%20Days-brightgreen?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-124%20%2F%20365%20Days-brightgreen?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Daily%20Commit-Active-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
 
@@ -16,11 +16,12 @@ A daily software engineering challenge dedicated to building clean, practical mi
 ---
 
 ## 📊 Progress Dashboard
-- **Completed**: `123 / 365` projects (33.7%)
-- **Last Updated**: `2026-12-26 04:41 UTC`
+- **Completed**: `124 / 365` projects (34.0%)
+- **Last Updated**: `2026-12-27 04:27 UTC`
 
 | Day | Project Title | Tech Stack | Concepts / Tags | Code Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Day 124** | [Token Bucket Rate Limiter (Go)](./projects/day-124-golang-rate-limiter) | `Go (Golang) Concurrent Systems & CLI` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-124-golang-rate-limiter) |
 | **Day 123** | [Token Bucket Rate Limiter (Python)](./projects/day-123-python-rate-limiter) | `Python / FastAPI / Async Systems` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-123-python-rate-limiter) |
 | **Day 122** | [Token Bucket Rate Limiter (PHP)](./projects/day-122-php-rate-limiter) | `PHP Modern (OOP & Micro-Service)` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-122-php-rate-limiter) |
 | **Day 121** | [Token Bucket Rate Limiter (MERN)](./projects/day-121-mern-rate-limiter) | `MERN / Node.js & React Full-Stack` | `rate-limiting` `security` `algorithms` | [View Code](./projects/day-121-mern-rate-limiter) |
